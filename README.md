@@ -3,8 +3,8 @@
 A responsive landing page for a fictional coffee subscription, built with HTML and CSS only.
 **Live demo:** https://alomgir-hossain.github.io/day-02-landing-page/
 
-<!-- ![Light mode](screenshots/light.png)
-![Dark mode](screenshots/dark.png) -->
+![Light mode](screenshots/light.png)
+![Dark mode](screenshots/dark.png)
 
 ## Features
 - Mobile first responsive layout
